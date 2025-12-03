@@ -6,7 +6,7 @@ function TodoList({ todos, onComplete }) {
       <h2>Child Component</h2>
       <ul>
         {todos.map((todo) => (
-          <li key={todo.id} style={{ marginBottom: "8px" }}>
+          <li key={todo.id}>
             {todo.text}{" "}
             {!todo.completed && (
               <button onClick={() => onComplete(todo.id)}>
